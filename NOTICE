@@ -1,0 +1,5 @@
+data/runs.csv is derived from sierra-research/tau-bench historical_trajectories
+(commit 59a200c6d575d595120f1cb70fea53cef0632f6b), MIT License, Copyright (c) 2024 Sierra.
+Only per-run numbers are kept (task id, trial, reward, use-case label, tool-call,
+turn, and character counts). No conversation text is redistributed.
+https://github.com/sierra-research/tau-bench

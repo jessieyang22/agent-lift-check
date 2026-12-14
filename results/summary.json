@@ -1,0 +1,38 @@
+{
+  "runs": 1980,
+  "tasks": 165,
+  "use_cases": 36,
+  "flip_rate": [
+    {
+      "agent": "claude-3.5-sonnet-new",
+      "domain": "airline",
+      "flip_rate": 0.64,
+      "tasks": 50
+    },
+    {
+      "agent": "claude-3.5-sonnet-new",
+      "domain": "retail",
+      "flip_rate": 0.5826086956521739,
+      "tasks": 115
+    },
+    {
+      "agent": "gpt-4o",
+      "domain": "airline",
+      "flip_rate": 0.52,
+      "tasks": 50
+    },
+    {
+      "agent": "gpt-4o",
+      "domain": "retail",
+      "flip_rate": 0.4260869565217391,
+      "tasks": 115
+    }
+  ],
+  "aa_reward_comparisons": 963,
+  "aa_reward_share_abs_lift_ge_20pct": 0.34164070612668745,
+  "aa_tool_calls_share_abs_lift_ge_20pct": 0.23284313725490197,
+  "ab_use_cases": 36,
+  "ab_use_cases_abs_rel_lift_ge_20pct": 14,
+  "ab_real_naive": 5,
+  "ab_real_clustered": 1
+}

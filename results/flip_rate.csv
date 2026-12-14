@@ -1,0 +1,5 @@
+agent,domain,flip_rate,tasks
+claude-3.5-sonnet-new,airline,0.64,50
+claude-3.5-sonnet-new,retail,0.5826086956521739,115
+gpt-4o,airline,0.52,50
+gpt-4o,retail,0.4260869565217391,115

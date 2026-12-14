@@ -1,0 +1,11 @@
+domain,use_case,tasks,pass_rate,share_tasks_flaky,runs_per_version_live,replays_per_version_paired,lift_possible
+airline,cancel_reservation,5,0.3,1.0,916,682,True
+airline,info_only,16,0.65625,0.6875,206,122,True
+airline,update_reservation_flights,5,0.35,0.8,729,421,True
+retail,cancel_pending_order,8,0.765625,0.625,121,57,True
+retail,cancel_pending_order+return_delivered_order_items,6,0.6666666666666666,0.5,197,79,True
+retail,exchange_delivered_order_items,25,0.69,0.76,177,113,True
+retail,info_only,7,0.9464285714285714,0.2857142857142857,23,19,False
+retail,modify_pending_order_address+modify_pending_order_items,7,0.7142857142857143,0.8571428571428571,157,141,True
+retail,modify_pending_order_items,14,0.625,0.5714285714285714,236,126,True
+retail,return_delivered_order_items,19,0.7763157894736842,0.42105263157894735,114,40,True
